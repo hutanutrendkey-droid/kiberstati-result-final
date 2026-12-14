@@ -35,7 +35,7 @@ a{color:#9A84FF;text-decoration:none}a:hover{color:#C2B5FF}
 .mp-point{display:none}.mp-point:hover{color:#4BE6D8}
 .mp-tsw{height:40px;padding:0 14px;border-radius:10px;border:1px solid transparent;background:transparent;color:#D5E1F5;font:500 14px/1 var(--mp-font-sans);cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;transition:border-color .2s,background .2s,color .2s}.mp-tsw b{font:600 12px/1 var(--mp-font-mono);color:#C2B5FF}.mp-tsw:hover{border-color:#2F3B55;color:#fff}.mp-tsw[aria-pressed="true"]{background:rgba(46,219,205,.1);border-color:#2EDBCD;color:#fff}.mp-tsw[aria-pressed="true"] b{color:#2EDBCD}
 @media (max-width:900px){.mp-hero3{grid-template-columns:minmax(0,1fr)}.mp-point{display:inline-flex}.mp-figs{grid-template-columns:minmax(0,1fr) !important}.mp-point svg{transform:rotate(90deg)}}
-@media (max-width:560px){.mp-panel{padding:16px 12px 12px !important}.mp-panel>a{grid-template-columns:84px minmax(0,1fr) !important;gap:12px !important;padding:8px !important}.mp-panel>a h3{font-size:15px !important}.mp-panel>a>div:last-child>div>span:last-child{display:none}}
+@media (max-width:560px){.mp-callbox{padding:24px 18px !important}.mp-in{font-size:15px !important;padding:0 14px !important}.mp-panel{padding:16px 12px 12px !important}.mp-panel>a{grid-template-columns:84px minmax(0,1fr) !important;gap:12px !important;padding:8px !important}.mp-panel>a h3{font-size:15px !important}.mp-panel>a>div:last-child>div>span:last-child{display:none}}
 
 .mp-art a:hover{color:#5B3FE6}
 .mp-ul>li{position:relative;padding-left:26px}.mp-ul>li::before{content:"";position:absolute;left:4px;top:.5em;width:8px;height:8px;border-radius:2px;background:linear-gradient(135deg,#7B61FF,#2EDBCD);transform:rotate(45deg)}
@@ -155,23 +155,17 @@ body.mp-lock{overflow:hidden}
       </div>
     </section>
 
-    <section id="call" style="border-top:1px solid rgba(255,255,255,.06);background-image:radial-gradient(700px 420px at 10% 100%,rgba(123,97,255,.12),transparent 60%);scroll-margin-top:72px">
-      <div style="max-width:1200px;margin:0 auto;padding:72px 24px;box-sizing:border-box;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:48px;align-items:center">
-        <div style="display:flex;flex-direction:column;gap:22px;min-width:0">
+    <section id="call" style="border-top:1px solid rgba(255,255,255,.06);background-image:radial-gradient(700px 420px at 10% 100%,rgba(46,219,205,.08),transparent 60%);scroll-margin-top:72px">
+      <div style="max-width:1200px;margin:0 auto;padding:72px 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px">
+        <div style="display:flex;flex-direction:column;gap:14px;max-width:760px">
           <h2 style="margin:0;font:700 clamp(34px,4vw,48px)/1.08 var(--mp-font-sans);letter-spacing:-.02em">Следующий шаг</h2>
           <p style="margin:0;font:600 clamp(20px,2.2vw,26px)/1.3 var(--mp-font-sans);letter-spacing:-.01em;color:#fff;text-wrap:balance">Созвонимся и покажем, как статьи увеличат <span style="color:#C2B5FF">продажи qweenkitchen.ru</span></p>
-          <div style="display:flex;flex-direction:column;gap:10px">
-            <div style="display:flex;gap:14px;align-items:flex-start;background:#0E1A32;border:1px solid #243045;border-radius:10px;padding:14px 16px"><span style="flex:none;font:600 12px/1.6 var(--mp-font-mono);color:#C2B5FF">{1}</span><span style="font:400 15px/1.5 var(--mp-font-sans);color:#D5E1F5">Разберём ваши 5 статей: что в них работает на поиск и на продажи</span></div>
-            <div style="display:flex;gap:14px;align-items:flex-start;background:#0E1A32;border:1px solid #243045;border-radius:10px;padding:14px 16px"><span style="flex:none;font:600 12px/1.6 var(--mp-font-mono);color:#C2B5FF">{2}</span><span style="font:400 15px/1.5 var(--mp-font-sans);color:#D5E1F5">Посчитаем, сколько трафика и заявок может дать контент вашему сайту</span></div>
-            <div style="display:flex;gap:14px;align-items:flex-start;background:#0E1A32;border:1px solid #243045;border-radius:10px;padding:14px 16px"><span style="flex:none;font:600 12px/1.6 var(--mp-font-mono);color:#C2B5FF">{3}</span><span style="font:400 15px/1.5 var(--mp-font-sans);color:#D5E1F5">Покажем, какие разделы каталога закрыть статьями в первую очередь</span></div>
-            <div style="display:flex;gap:14px;align-items:flex-start;background:#0E1A32;border:1px solid #243045;border-radius:10px;padding:14px 16px"><span style="flex:none;font:600 12px/1.6 var(--mp-font-mono);color:#C2B5FF">{4}</span><span style="font:400 15px/1.5 var(--mp-font-sans);color:#D5E1F5">Узнаем о магазине больше, чтобы следующие статьи были ещё сильнее</span></div>
-          </div>
         </div>
-
-        <div style="min-width:0;background:#0E1A32;border:1px solid #243045;border-radius:16px;padding:32px 34px;display:flex;flex-direction:column;gap:18px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:24px;align-items:stretch">
+          <div class="mp-callbox" style="min-width:0;background:linear-gradient(180deg,#112443,#0D1A33);border:1px solid rgba(46,219,205,.5);border-radius:18px;padding:34px 36px;display:flex;flex-direction:column;justify-content:center;gap:18px;box-shadow:0 0 0 4px rgba(46,219,205,.06),0 24px 60px -24px rgba(46,219,205,.35)">
           <div id="mp-form">
             <div style="display:flex;flex-direction:column;gap:18px">
-              <div style="font:700 24px/1.25 var(--mp-font-sans);letter-spacing:-.01em;color:#fff">Запишитесь на звонок</div>
+              <div style="font:700 26px/1.2 var(--mp-font-sans);letter-spacing:-.01em;color:#fff">Запишитесь на звонок</div>
               <div style="display:flex;flex-direction:column;gap:10px"><label for="phone" style="font:500 15px/1 var(--mp-font-sans);color:#D5E1F5">Телефон или Telegram</label><input id="phone" class="mp-in" placeholder="+7 900 000-00-00 или @name"></div>
               <div style="display:flex;flex-direction:column;gap:10px"><label for="when" style="font:500 15px/1 var(--mp-font-sans);color:#D5E1F5">Когда удобно созвониться</label><input id="when" class="mp-in" placeholder="например, завтра после 14:00"></div>
               <div id="mp-err" hidden><div style="background:#211A0C;border:1px solid #6A6648;border-radius:10px;padding:10px 14px;font:500 14px/1.4 var(--mp-font-sans);color:#F4DFC0">Укажите телефон или Telegram, чтобы мы могли связаться.</div></div>
@@ -187,6 +181,14 @@ body.mp-lock{overflow:hidden}
               <div style="display:flex;align-items:center;gap:12px;background:rgba(46,219,205,.07);border:1px solid #1E4E55;border-radius:10px;padding:16px 18px;font:600 17px/1.4 var(--mp-font-sans);color:#fff"><svg width="20" height="20" style="flex:none" aria-hidden="true"><path d="M4 10.5L8.5 15L16 6" fill="none" stroke="#2EDBCD" style="stroke-width:2;stroke-linecap:round;stroke-linejoin:round"></path></svg>Спасибо, Алексей вам позвонит</div>
               <p style="margin:0;font:400 15px/1.55 var(--mp-font-sans);color:#D5E1F5">Пока ждёте звонка, статьи остаются на этой странице. Можно показать их коллегам или сразу разместить на сайте.</p>
             </div>
+          </div>
+          </div>
+          <div class="mp-callbox" style="min-width:0;background:rgba(14,26,50,.55);border:1px solid #243045;border-radius:18px;padding:30px 34px 16px;display:flex;flex-direction:column">
+            <div style="font:700 20px/1.3 var(--mp-font-sans);color:#fff;padding-bottom:12px">Что сделаем на звонке</div>
+            <div style="flex:1;display:flex;gap:16px;align-items:center;padding:14px 0;border-top:1px solid rgba(255,255,255,.07)"><span style="flex:none;width:34px;font:600 14px/1 var(--mp-font-mono);color:#C2B5FF">{1}</span><span style="font:400 16px/1.5 var(--mp-font-sans);color:#D5E1F5;text-wrap:pretty">Разберём ваши 5 статей: что в них работает на поиск и на продажи</span></div>
+            <div style="flex:1;display:flex;gap:16px;align-items:center;padding:14px 0;border-top:1px solid rgba(255,255,255,.07)"><span style="flex:none;width:34px;font:600 14px/1 var(--mp-font-mono);color:#C2B5FF">{2}</span><span style="font:400 16px/1.5 var(--mp-font-sans);color:#D5E1F5;text-wrap:pretty">Посчитаем, сколько трафика и заявок может дать контент вашему сайту</span></div>
+            <div style="flex:1;display:flex;gap:16px;align-items:center;padding:14px 0;border-top:1px solid rgba(255,255,255,.07)"><span style="flex:none;width:34px;font:600 14px/1 var(--mp-font-mono);color:#C2B5FF">{3}</span><span style="font:400 16px/1.5 var(--mp-font-sans);color:#D5E1F5;text-wrap:pretty">Покажем, какие разделы каталога закрыть статьями в первую очередь</span></div>
+            <div style="flex:1;display:flex;gap:16px;align-items:center;padding:14px 0;border-top:1px solid rgba(255,255,255,.07)"><span style="flex:none;width:34px;font:600 14px/1 var(--mp-font-mono);color:#C2B5FF">{4}</span><span style="font:400 16px/1.5 var(--mp-font-sans);color:#D5E1F5;text-wrap:pretty">Узнаем о магазине больше, чтобы следующие статьи были ещё сильнее</span></div>
           </div>
         </div>
       </div>
